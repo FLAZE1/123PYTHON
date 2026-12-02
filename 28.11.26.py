@@ -93,11 +93,14 @@
 # print(b)
 
 #7
-a=input().split()
-k=int(input())%len(a)
-for i in range(len(a)):
-    a[i]=int(a[i])
+# a=input().split()
+# k=int(input())%len(a)
+# for i in range(len(a)):
+#     a[i]=int(a[i])
+#
+# if a!=0:
+#     a=a[-k:]+a[:-k]
+# print(a)
 
-if a!=0:
-    a=a[-k:]+a[:-k]
-print(a)
+
+
