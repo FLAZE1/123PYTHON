@@ -19,5 +19,4 @@
 # c=a[k:]+a[:k]
 # print(c[0])
 
-#4
-a=list(map(int,input().split()))
+
