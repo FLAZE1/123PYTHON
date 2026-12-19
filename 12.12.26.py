@@ -110,10 +110,9 @@
 # print(len(b))
 
 #5
-a=input().split()
-a=input()
-s={}
+a=input().lower().split()
+s=input().lower()
+b={}
 for i in a:
-    r=int(i[:-1])
-    s.update({r: s.get(r,0)+1})
-print(s)
+    b[i] = b.get(i, 0) + 1
+print(b.get(s, 0))
